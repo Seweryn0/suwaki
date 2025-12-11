@@ -1,0 +1,68 @@
+﻿<Window x:Class="rgb.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Wzornik kolorów RGB. Wykonał 00000000000"
+        Height="420" Width="600"
+        Background="Cornsilk">
+
+    <Grid Margin="20">
+
+        <TextBlock Text="Dobierz kolor suwakami i zapisz przyciskiem:"
+                   FontSize="16"
+                   Margin="0,0,0,10"/>
+
+        <StackPanel Margin="0,40,0,0">
+
+
+            <Border x:Name="duzyProstokat"
+                    Height="120"
+                    Background="White"
+                    BorderBrush="Black"
+                    BorderThickness="1"
+                    Margin="0,0,0,20"/>
+
+            
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="R" Width="20"/>
+                <Slider x:Name="suwakR" Minimum="0" Maximum="255" Value="255" Width="300" Margin="10,0"/>
+                <TextBlock x:Name="etykietaR" Text="255" Width="40"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                <TextBlock Text="G" Width="20"/>
+                <Slider x:Name="suwakG" Minimum="0" Maximum="255" Value="255" Width="300" Margin="10,0"/>
+                <TextBlock x:Name="etykietaG" Text="255" Width="40"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                <TextBlock Text="B" Width="20"/>
+                <Slider x:Name="suwakB" Minimum="0" Maximum="255" Value="255" Width="300" Margin="10,0"/>
+                <TextBlock x:Name="etykietaB" Text="255" Width="40"/>
+            </StackPanel>
+
+            
+            <Button x:Name="przycisk"
+                    Content="Pobierz"
+                    Background="Peru"
+                    Foreground="White"
+                    Width="100"
+                    Height="30"
+                    Margin="0,20,0,10"/>
+
+
+            
+            <Border x:Name="malyProstokat"
+                    Height="50"
+                    Background="White"
+                    BorderBrush="Black"
+                    BorderThickness="1">
+                <TextBlock x:Name="tekst"
+                           Text="255, 255, 255"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"/>
+            </Border>
+
+        </StackPanel>
+
+    </Grid>
+</Window>
